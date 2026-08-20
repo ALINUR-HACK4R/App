@@ -1,0 +1,6 @@
+{
+  "name": "Files",
+  "description": "A fast, modern, and intuitive file manager with storage analysis, document editor, media viewer, and quick search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
